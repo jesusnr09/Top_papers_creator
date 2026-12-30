@@ -2,7 +2,7 @@
 
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/jnichor/Top_papers_creator?style=social)](https://github.com/jnichor/Top_papers_creator/stargazers)
+[![Stars](https://img.shields.io/github/stars/jesusnr09/Top_papers_creator?style=social)](https://github.com/jesusnr09/Top_papers_creator/stargazers)
 [![Powered by Claude Code](https://img.shields.io/badge/Powered%20by-Claude%20Code-D97757)](https://claude.ai/code)
 [![Runs on Antigravity](https://img.shields.io/badge/Runs%20on-Google%20Antigravity-4285F4)](https://antigravity.google/)
 
@@ -46,7 +46,7 @@ The pipeline is built on top of the [Claude Code](https://claude.ai/code) CLI an
 **Setup:**
 
 ```bash
-git clone https://github.com/jnichor/Top_papers_creator.git
+git clone https://github.com/jesusnr09/Top_papers_creator.git
 cd Top_papers_creator
 pip install pandas numpy requests
 ```
